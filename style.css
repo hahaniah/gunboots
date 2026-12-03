@@ -15,5 +15,5 @@ canvas {
   content: "";
   position: absolute; inset: 0;
   pointer-events: none;
-  background: repeating-linear-gradient(to bottom, rgba(0,0,0,.18) 0 1px, transparent 1px 3px);
+  background: repeating-linear-gradient(to bottom, rgba(0,0,0,.01) 0 1px, transparent 1px 3px);
 }
